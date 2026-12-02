@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-02",
+  "status": "CANDIDATE",
+  "source_validation": [
+    {
+      "check": "Reproducible offline artifact",
+      "status": "PASS"
+    },
+    {
+      "check": "DNS-only allowlist, removable independent namespace",
+      "status": "PASS"
+    },
+    {
+      "check": "Protected samples and domain boundaries (model only)",
+      "status": "PASS"
+    },
+    {
+      "check": "Reject output traversal and outside writes",
+      "status": "PASS"
+    },
+    {
+      "check": "Reject broad domains, wildcard, duplicate and resolver substitution",
+      "status": "PASS"
+    },
+    {
+      "check": "Python syntax and required notices",
+      "status": "PASS"
+    }
+  ],
+  "plist_syntax": "PASS",
+  "dns_settings_equal_to_original": "PASS",
+  "portable_build": "PASS",
+  "symlink_output_refused": "PASS",
+  "local_links": "PASS",
+  "personal_path_and_common_secret_patterns": "PASS",
+  "privacy_scan_limit": "Pattern scan and reviewed file allowlist; not proof against every possible secret",
+  "phone_installation": "PHONE_TEST_REQUIRED",
+  "public_profile_sha256": "a0d85b0e1525ed3fb465fd027a55253e481a0b2b01d00a90634df869da00f318",
+  "original_working_profile_unchanged": "PASS",
+  "github_published": false
+}

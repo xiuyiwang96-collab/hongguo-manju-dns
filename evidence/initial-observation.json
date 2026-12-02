@@ -1,0 +1,15 @@
+{
+  "recorded_date": "2026-12-02",
+  "source": "Single user screenshots and voluntary textual feedback; no screenshots or identifying fields included",
+  "tested_artifact": "Original private prototype v0.1, not the public candidate",
+  "prototype_sha256": "53a5c2217c9e40f50f405e791ec984f5e10d3041c8a26eddd5de079ab362aacf",
+  "device": "iPhone 13 Pro Max",
+  "ios_version": "27.2.1",
+  "app": "红果漫剧",
+  "app_version": "7.4.5",
+  "prototype_installation": "PASS",
+  "reported_observation": "观察期未再见广告；未记录时长、集数和基线",
+  "causal_effect": "UNKNOWN",
+  "public_candidate_installation": "PHONE_TEST_REQUIRED",
+  "work_reboot_removal": "PHONE_TEST_REQUIRED"
+}
