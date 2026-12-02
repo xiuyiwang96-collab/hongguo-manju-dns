@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0-preview",
+  "status": "CANDIDATE",
+  "phone_status": "PHONE_TEST_REQUIRED",
+  "server_url": "https://dns.adguard-dns.com/dns-query",
+  "domains": [
+    "ads3-normal.zijieapi.com",
+    "ads5-normal.zijieapi.com",
+    "api-access.pangolin-sdk-toutiao.com",
+    "api-access.pangolin-sdk-toutiao1.com"
+  ],
+  "matching": "Apple SupplementalMatchDomains: each domain and its subdomains; affects all apps",
+  "source": "https://github.com/k6nfmm7dbr-commits/hongguo-lite/blob/1a51ba09a6fdfb99ac763b8a3cf9eeaa412c1231/surge/hongguo-lite.sgmodule",
+  "selection": "Finite instances of upstream pangolin keyword and ads-normal regex; not proof of target-app traffic attribution"
+}

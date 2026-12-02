@@ -1,0 +1,13 @@
+build/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.p12
+*.pfx
+*.key
+*.pem
+*.har
+*.pcap
+*.pcapng

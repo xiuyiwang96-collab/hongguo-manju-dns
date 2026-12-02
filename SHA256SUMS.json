@@ -1,0 +1,22 @@
+{
+  ".github/ISSUE_TEMPLATE/compatibility_report.md": "ded3eaf19d7ce2dbfeca80395d60be6aa092d2e3dd7c9dc29c76ca73fe1b548d",
+  ".gitignore": "1a445df187370c54c95ae35ca22c827092bdd4a63bf629256926786634826468",
+  "CHANGELOG.md": "52cab4a59a5c7bcb27a738d5d737794b871408d855708aee525494da95342658",
+  "CONTRIBUTING.md": "d0073850094d0d32a719d2c11a6a1495e93c30ac2f09ceda971d96c7d61a43f5",
+  "LICENSE": "359b7e41f2cdcbd805a1f7dc20fe6adacbd69358b0fe75701b5c0f930ee3cc98",
+  "README.md": "b2504c3d4d72c5d926f8ac8c07b147b71f2e2621e71f71eb8e51653a760263a7",
+  "THIRD_PARTY_NOTICES.md": "761b50dba2a4f394d677e7984d26b50b2f425b415bf556348ee74dfa1ebc244f",
+  "docs/COMPATIBILITY.md": "9c42b488bf5c54f02ef8684cf9a88fc98d786679d75e6f42b442e640a5c65b88",
+  "docs/PRIVACY.md": "e6b8be7550b11e3389d71bf7a1fe6b6539bc497a828f4ee3c2fe01e6b4493a4f",
+  "docs/SECURITY_REVIEW.md": "bc425cf1f78abf4e91c90c49153ab3bb92c43dc4fdaf66e75917c6302c3bb3b7",
+  "docs/SHARE.md": "be2bbb46a266b53200cb777c40ba7e1bd7539bfe80e6ce5dc7749f465f7c79ef",
+  "docs/TESTING.md": "5a4d1d7c8f4274ea1403c62e4167a624d597a1d1a0b3b7de322da60eb2bb75bb",
+  "evidence/dns-observation.json": "a1c9ddf84cb27f375fcdb5e23e0b6edce8d7a9eda25adc64e0c10d16d3a8f2ad",
+  "evidence/initial-observation.json": "e67a4e4b11ee30cdbf732d332d07f3654d1a9609df95529d9f5162d50c62c22d",
+  "evidence/offline-validation.json": "a0e0100df88a23691d5cc773f27a612533a312d9c441fa92c9dd7567a539870b",
+  "licenses/hongguo-lite-MIT.txt": "3e55705797fdb06f9d0b08e40a2e9adddf1a4946a52fce1fd640db20bb5de639",
+  "profiles/hongguo-manju-scoped-dns.mobileconfig": "a0d85b0e1525ed3fb465fd027a55253e481a0b2b01d00a90634df869da00f318",
+  "rules.json": "5bfd0f4a086e38520811414d227573269643b5d0c1f1d24e98135d7d13af1821",
+  "scripts/build.py": "655bcbf7a13c4de935fd47070c324d5775e91e9071745f221f52c34794c87e38",
+  "scripts/verify.py": "6a5b31664076391cfe22c3b2d27ad0cfb539c585ea872df96c4cf225b5f311c6"
+}
