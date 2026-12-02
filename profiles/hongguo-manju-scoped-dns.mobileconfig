@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>HTTPS</string>
+				<key>ServerURL</key>
+				<string>https://dns.adguard-dns.com/dns-query</string>
+				<key>SupplementalMatchDomains</key>
+				<array>
+					<string>ads3-normal.zijieapi.com</string>
+					<string>ads5-normal.zijieapi.com</string>
+					<string>api-access.pangolin-sdk-toutiao.com</string>
+					<string>api-access.pangolin-sdk-toutiao1.com</string>
+				</array>
+			</dict>
+			<key>PayloadDisplayName</key>
+			<string>四域定向加密DNS（实验候选）</string>
+			<key>PayloadIdentifier</key>
+			<string>local.ios-scoped-dns.hongguo-manju.dns</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>72CD4FC8-846A-5AEE-82C6-C1D8DEBB1FC6</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>实验性四域定向DNS配置；依赖AdGuard公共DNS，服务可见查询域名和来源IP。无根证书、无HTTPS解密。公开候选未真机验收，可能影响播放或其他App同域功能，可手动移除。</string>
+	<key>PayloadDisplayName</key>
+	<string>红果漫剧定向DNS · 实验版 v0.1.0-preview</string>
+	<key>PayloadIdentifier</key>
+	<string>local.ios-scoped-dns.hongguo-manju</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>2644373A-357F-547C-98A0-7A55F83FEDA2</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
