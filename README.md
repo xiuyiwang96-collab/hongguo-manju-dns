@@ -68,3 +68,7 @@ python3 -B scripts/verify.py
 原创代码及文档采用 [MIT](LICENSE)。有限域名候选参考 MIT 项目 [hongguo-lite](https://github.com/k6nfmm7dbr-commits/hongguo-lite/tree/1a51ba09a6fdfb99ac763b8a3cf9eeaa412c1231)，保留[上游版权和许可](licenses/hongguo-lite-MIT.txt)。依赖 Apple 原生 DNS 能力和 AdGuard 公共服务；没有发明新的 DNS 或广告过滤协议。
 
 发现问题欢迎提交脱敏的复现条件。无需提供账号、序列号、MAC 地址、节点配置或完整抓包。维护为尽力而为，没有响应时间或永久维护承诺。
+
+## 反馈与支持
+
+欢迎在 Issues 提出意见和建议，也欢迎反馈安装与使用情况。若这个项目对你有帮助，欢迎点一个 ⭐ Star 支持，也方便以后找到它。
