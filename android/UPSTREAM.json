@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/IngoZenz/personaldnsfilter",
+  "commit": "38951ab6b6edae40fa80cfae630ae4aaec89fcbd",
+  "license": "GPL-2.0-or-later",
+  "reused_files": [
+    {
+      "path": "java/ip/IPPacket.java",
+      "sha256": "db98f527f29790694ce9505ca809907d92237ec28d7cf49059cb6d5169036736",
+      "modified": false
+    },
+    {
+      "path": "java/ip/UDPPacket.java",
+      "sha256": "57008906d880fd5a65cb56f300eff2e4e2267fbeb1562640e4b570c4965b3f04",
+      "modified": false
+    },
+    {
+      "path": "java/ip/CheckSum.java",
+      "sha256": "3f88abe6ae7809fad1a70d7ccad529c8446ff3b50e5c9318244dc8c0a32b3d75",
+      "modified": false
+    }
+  ]
+}
