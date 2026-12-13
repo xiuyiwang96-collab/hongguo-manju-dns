@@ -1,0 +1,3 @@
+# Checksums and the reproducible profile depend on exact bytes.
+# Never convert line endings on checkout or commit, on any platform.
+* -text
